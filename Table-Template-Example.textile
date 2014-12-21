@@ -1,6 +1,6 @@
 Table template is one of the custom Slim table types defined by this plugin. This table type is a custom extension of "Slim's scenario":http://fitnesse.org/FitNesse.UserGuide.WritingAcceptanceTests.SliM.ScenarioTable, to define a parameterized script. The advantage of this custom extension is that the scenario's parameters do not have to be listed in its first row (but only in the rows where they are used and in the decision table). This is, of course, especially convenient when there are many parameters.
 
-In the example below the _table template_ is invoked multiple times from a "Decision table":http://fitnesse.org/FitNesse.UserGuide.WritingAcceptanceTests.SliM.DecisionTable, once for each row. 
+In the example below the _table template_ is invoked multiple times from a "Decision table":http://fitnesse.org/FitNesse.UserGuide.WritingAcceptanceTests.SliM.DecisionTable, once for each row. _(The example uses the "browser test fixture":https://github.com/fhoeben/hsac-fitnesse-fixtures/wiki/3.-BrowserTest-Examples from "hsac-fitnesse-fixtures":https://github.com/fhoeben/hsac-fitnesse-fixtures)_
 
 |table template|\3. check original price                                             |
 |open          |\3. http://www.funda.nl                                              |
