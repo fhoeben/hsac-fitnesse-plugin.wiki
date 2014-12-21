@@ -2,14 +2,14 @@ Table template is one of the custom Slim table types defined by this plugin. Thi
 
 In the example below the _table template_ is invoked multiple times from a "Decision table":http://fitnesse.org/FitNesse.UserGuide.WritingAcceptanceTests.SliM.DecisionTable, once for each row. 
 
-|table template|check original price                                             |
-|open          |http://www.funda.nl                                              |
+|table template|\3. check original price                                             |
+|open          |\3. http://www.funda.nl                                              |
 |enter         |@{address}, @{city}|as                        |Locatie           |
 |select        |€ 1.000.000        |for                       |Prijsklasse       |
 |select        |€ 2.000.000        |for                       |tot               |
-|click         |Zoeken                                                           |
-|click         |@{address}                                                       |
-|click         |Kenmerken                                                        |
+|click         |\3. Zoeken                                                           |
+|click         |\3. @{address}                                                       |
+|click         |\3.Kenmerken                                                        |
 |check         |value of           |Vraagprijs                |@{price}          |
 |check         |value of           |Oorspronkelijke vraagprijs|@{originalPrice}  |
 |check         |value of           |Inhoud                    |@{volume}         |
