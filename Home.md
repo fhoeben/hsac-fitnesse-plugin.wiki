@@ -1,8 +1,8 @@
 # Plugin to add some additional features to a [FitNesse](http://fitnesse.org) wiki.
 
 ## Wiki symbols:
-- [Relative dates](../1.-Symbol-Samples): months or weekdays from today (extension on standard !today)
-- [Random values](../1.-Symbol-Samples): strings, numbers and Burger Service Numbers (Dutch social security numbers)
+- [Relative dates](../1.-Symbol-Samples#relative-dates): months or weekdays from today (extension on standard !today)
+- [Random values](../1.-Symbol-Samples#random-values): strings, numbers and [Burger Service Numbers (Dutch social security numbers)](../1.-Symbol-Samples#random-burger-service-nummers)
 
 ## Slim tables:
 - [table template](../2.-Table-Template-Example): scenario without need to define all parameters in first line
