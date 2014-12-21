@@ -1,0 +1,21 @@
+Additional Wiki constructs defined by this plugin.
+
+h1. Random Values
+
+|random positive integer                                         |@!randomInt@| 1882658740                                  |
+|random integer (between where upper is non-inclusive)           |@!randomInt (10,20)@|12                               |
+|random string (random (but at most 100) length)                 |@!randomString@|0}*Uë#wπ]æpøaΩ¶®∫69&Zcv#$£j±$≤44                                    |
+|random string (fixed length)                                    |@!randomString (20)@|Q#UZ√4u;√x4äB_åJ4QUç                               |
+|random string (fixed length, choice of characters)              |@!randomString (10) (abcdefghijklmnopqrstuvwxyz -)@|zhxki hflb|
+|random string (fixed length, choice of characters, fixed prefix)|@!randomString (10) (xyz) (aap)@| aapyxxxzyx                   |
+
+h1. Relative Dates
+
+|months from today                                               |@!monthsFromToday (yyyy-MM-dd) +10@|2015-10-21                |
+|week days from today                                            |@!weekDaysFromToday (yyyy-MM-dd) -6@|2014-12-14               |
+
+h1. Random 'Burger Service Nummer's
+
+Random value matching structural constraints on 'Burger Service Nummer' (Dutch social security number).
+
+|random BSN                                                      |@!randomBSN@| 181130944                                       |
