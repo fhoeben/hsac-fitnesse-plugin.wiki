@@ -2,7 +2,7 @@ Table template is one of the custom Slim table types defined by this plugin. Thi
 
 In the example below the _table template_ is invoked multiple times from a "Decision table":http://fitnesse.org/FitNesse.UserGuide.WritingAcceptanceTests.SliM.DecisionTable, once for each row. 
 
-pre.. |table template|check original price                                             |
+|table template|check original price                                             |
 |open          |http://www.funda.nl                                              |
 |enter         |@{address}, @{city}|as                        |Locatie           |
 |select        |€ 1.000.000        |for                       |Prijsklasse       |
