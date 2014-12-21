@@ -1,5 +1,7 @@
 _Storyboard_ is a custom Slim table type, based on "Slim's ScriptTable":http://fitnesse.org/FitNesse.UserGuide.WritingAcceptanceTests.SliM.ScriptTable, which will call a method @String takeScreenshot(String)@ on its fixture after each action. _Template story board_ is derived from "table template":https://github.com/fhoeben/hsac-fitnesse-plugin/wiki/Table-Template-Example, a further custom extension of "Slim's scenario":http://fitnesse.org/FitNesse.UserGuide.WritingAcceptanceTests.SliM.ScenarioTable, to define a parameterized script where a screenshot is taken for each action.
 
+h2. Sample Usage
+
  _The example below uses the "browser test fixture":https://github.com/fhoeben/hsac-fitnesse-fixtures/wiki/3.-BrowserTest-Examples from "hsac-fitnesse-fixtures":https://github.com/fhoeben/hsac-fitnesse-fixtures which implements the @takeScreenshot()@ method by having Selenium take a screenshot and returning a HTML @img@ tag, which will show the screenshot as the last cell in each row._
 
 |template storyboard|\3. check original price                                             |
@@ -22,3 +24,8 @@ _Storyboard_ is a custom Slim table type, based on "Slim's ScriptTable":http://f
 |address         |city   |price           |original price  |square meters|year built|volume  |
 |Maliebaan 50 A  |Utrecht|€ 1.295.000 k.k.|€ 1.395.000 k.k.|300          |1930      |900 m³  |
 |Wilhelminapark 2|Utrecht|€ 1.975.000 k.k.|null            |440          |Voor 1906 |1.300 m³|
+
+
+h2. Output
+
+!https://cloud.githubusercontent.com/assets/5467859/5518126/c62e47ca-8916-11e4-8e3e-d2edcf5e0c63.png(Sample of FitNesse result using template storyboard above)!
