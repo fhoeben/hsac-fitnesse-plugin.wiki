@@ -1,13 +1,13 @@
 # Plugin to add some additional features to a [FitNesse](http://fitnesse.org) wiki.
 
 ## Wiki symbols:
-- Relative dates: months or weekdays from today (extension on standard !today)
-- Random values: strings, numbers and Burger Service Numbers (Dutch social security numbers)
+- [Relative dates](../1.-Symbol-Samples): months or weekdays from today (extension on standard !today)
+- [Random values](../1.-Symbol-Samples): strings, numbers and Burger Service Numbers (Dutch social security numbers)
 
 ## Slim tables:
-- table template: scenario without need to define all parameters in first line
-- storyboard: script which takes a 'screenshot' after each row
-- template storyboard: 'table template' scenario where a 'screenshot' is taken for each row
+- [table template](../2.-Table-Template-Example): scenario without need to define all parameters in first line
+- [storyboard](../3.-(Template)-Storyboard-Example): script which takes a 'screenshot' after each row
+- [template storyboard](../3.-(Template)-Storyboard-Example): 'table template' scenario where a 'screenshot' is taken for each row
 
 ## Usage:
 This plugin is included in the FitNesse baseline installation of https://github.com/fhoeben/hsac-fitnesse-fixtures.
