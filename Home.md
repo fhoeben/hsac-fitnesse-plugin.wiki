@@ -6,8 +6,7 @@
 
 ## Slim tables:
 - [table template](2.-Table-Template-Example): scenario without need to define all parameters in first line
-- [storyboard](3.-(Template)-Storyboard-Example): script which takes a 'screenshot' after each row
-- [template storyboard](3.-(Template)-Storyboard-Example): 'table template' scenario where a 'screenshot' is taken for each row
+- [storyboard](3.-Storyboard-Example): script which takes a 'screenshot' after each row
 
 ## Usage:
 This plugin is included in the FitNesse baseline installation of https://github.com/fhoeben/hsac-fitnesse-fixtures.
