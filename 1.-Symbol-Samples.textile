@@ -13,12 +13,10 @@ h1. Relative Dates
 
 |months from today                                               |@!monthsFromToday (yyyy-MM-dd) +10@|2015-10-21                |
 |week days from today                                            |@!weekDaysFromToday (yyyy-MM-dd) -6@|2014-12-14               |
-|Date for next Monday, if today is not a Monday|||
-|Date for next Monday, if today is not a Monday|||
-|Date for next Monday, if today is not a Monday|||
-|Date for next Monday, if today is not a Monday|||
-|Date for next Monday, if today is not a Monday|||
-|Date for next Monday, if today is not a Monday|||
+|Date for next Monday if today is not a Monday, else today's date|@!Monday@|2017-03-13|
+|Date for next Tuesday if today is not a Tuesday, else today's date plus three days|@!Tuesday +3@|2017-03-17|
+|Date for next Wednesday if today is not a Wednesday, else today's date minus two days|@!Wednesday -2@|2017-03-13|
+|The days of the week symbol goes for all days.|
 
 h1. Random 'Burger Service Nummer's
 
