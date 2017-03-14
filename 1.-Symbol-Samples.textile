@@ -16,9 +16,7 @@ h1. Relative Dates
 |Date for next Monday if today is not a Monday, else today's date|@!Monday@|2017-03-13|
 |Date for three days after next Tuesday if today is not a Tuesday, else today's date plus three days|@!Tuesday +3@|2017-03-17|
 |Date for two days before next Wednesday if today is not a Wednesday, else today's date minus two days|@!Wednesday -2@|2017-03-13|
-|~.
-|Besides `!Monday`, `!Tuesday` and `!Wednesday` the other days of the week have similar symbols.|
-|-.
+|\2. Besides `!Monday`, `!Tuesday` and `!Wednesday` the other days of the week have similar symbols.|
 
 h1. Random 'Burger Service Nummer's
 
